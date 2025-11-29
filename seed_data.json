@@ -1,0 +1,169 @@
+{
+    "patient_profile": {
+        "patient_id": "884-21-JD",
+        "first_name": "John",
+        "last_name": "Doe",
+        "dob": "1983-11-14",
+        "gender": "Male",
+        "current_age": 40,
+        "blood_type": "O+",
+        "metrics": {
+            "height_cm": 178,
+            "weight_kg": 102,
+            "bmi": 32.1,
+            "smoking_status": "Non-smoker"
+        }
+    },
+    "medical_conditions": [
+        {
+            "condition_id": "C-001",
+            "name": "Bronchial Asthma",
+            "icd_10_code": "J45.909",
+            "onset_date": "1983-11-15",
+            "age_at_onset": 0,
+            "status": "Active",
+            "severity": "Moderate-Persistent",
+            "notes": "Diagnosed at birth. Exacerbated by cold weather."
+        },
+        {
+            "condition_id": "C-002",
+            "name": "Chronic Tonsillitis",
+            "icd_10_code": "J35.01",
+            "onset_date": "1993-02-10",
+            "age_at_onset": 10,
+            "status": "Resolved",
+            "resolution_date": "1993-06-15",
+            "notes": "Resolved via Tonsillectomy."
+        },
+        {
+            "condition_id": "C-003",
+            "name": "Obesity (Class I)",
+            "icd_10_code": "E66.9",
+            "onset_date": "1998-08-20",
+            "age_at_onset": 15,
+            "status": "Active",
+            "notes": "Rapid weight gain correlated with reduced activity."
+        },
+        {
+            "condition_id": "C-004",
+            "name": "Type 2 Diabetes Mellitus",
+            "icd_10_code": "E11.9",
+            "onset_date": "2000-12-05",
+            "age_at_onset": 17,
+            "status": "Active",
+            "notes": "Early onset associated with obesity."
+        },
+        {
+            "condition_id": "C-005",
+            "name": "Essential Hypertension",
+            "icd_10_code": "I10",
+            "onset_date": "2018-03-12",
+            "age_at_onset": 35,
+            "status": "Active",
+            "notes": "BP consistently >140/90."
+        }
+    ],
+    "medication_log": [
+        {
+            "med_id": "M-101",
+            "name": "Albuterol Syrup",
+            "condition_ref": "C-001",
+            "start_date": "1983-11-20",
+            "end_date": "1988-11-20",
+            "dosage": "2mg/5mL",
+            "frequency": "PRN",
+            "status": "Discontinued",
+            "reason": "Age adjustment"
+        },
+        {
+            "med_id": "M-102",
+            "name": "Amoxicillin",
+            "condition_ref": "C-002",
+            "start_date": "1993-06-15",
+            "end_date": "1993-06-25",
+            "dosage": "250mg",
+            "frequency": "TID (3x Daily)",
+            "status": "Completed",
+            "reason": "Post-Tonsillectomy"
+        },
+        {
+            "med_id": "M-103",
+            "name": "Metformin",
+            "condition_ref": "C-004",
+            "start_date": "2000-12-10",
+            "end_date": "2009-12-10",
+            "dosage": "500mg",
+            "frequency": "QD (1x Daily)",
+            "status": "Discontinued",
+            "reason": "Dose Increase Needed"
+        },
+        {
+            "med_id": "M-104",
+            "name": "Metformin",
+            "condition_ref": "C-004",
+            "start_date": "2009-12-11",
+            "end_date": "2023-01-01",
+            "dosage": "1000mg",
+            "frequency": "BID (2x Daily)",
+            "status": "Discontinued",
+            "reason": "Switched to ER formulation"
+        },
+        {
+            "med_id": "M-105",
+            "name": "Lisinopril",
+            "condition_ref": "C-005",
+            "start_date": "2018-03-20",
+            "end_date": null,
+            "dosage": "10mg",
+            "frequency": "QD (1x Daily)",
+            "status": "Active"
+        },
+        {
+            "med_id": "M-106",
+            "name": "Metformin ER",
+            "condition_ref": "C-004",
+            "start_date": "2023-01-02",
+            "end_date": null,
+            "dosage": "2000mg",
+            "frequency": "QD (1x Daily)",
+            "status": "Active"
+        },
+        {
+            "med_id": "M-107",
+            "name": "Fluticasone Propionate",
+            "condition_ref": "C-001",
+            "start_date": "2000-01-15",
+            "end_date": null,
+            "dosage": "110mcg",
+            "frequency": "2 Puffs BID",
+            "status": "Active"
+        }
+    ],
+    "appointment_rules": {
+        "pediatric_phase": {
+            "age_range": "0-14",
+            "specialty": "Pediatrics",
+            "frequency_months": 3
+        },
+        "adolescent_phase": {
+            "age_range": "15-18",
+            "specialty": "Endocrinology",
+            "frequency_months": 3
+        },
+        "adult_maintenance": {
+            "age_range": "19-34",
+            "specialty": "General Practice",
+            "frequency_months": 6
+        },
+        "complex_care": {
+            "age_range": "35-100",
+            "specialty": "Internal Medicine",
+            "frequency_months": 3,
+            "required_labs": [
+                "HbA1c",
+                "Lipid Panel",
+                "Kidney Function"
+            ]
+        }
+    }
+}
